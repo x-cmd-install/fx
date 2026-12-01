@@ -24,16 +24,6 @@ Total: **25,841** lines of code across **142** files in the top 5 languages.
 | Yaml | 45 | 0 | 5 | 1 |
 | Zsh | 33 | 3 | 5 | 1 |
 
-## OpenSSF Scorecard
-
-Overall score: **4 / 10**
-
-Lowest-scoring checks:
-
-- **Code-Review** (2/10) — Found 6/29 approved changesets -- score normalized to 2
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-
 ## Source
 
 - **Upstream**: <https://github.com/antonmedv/fx>
@@ -48,22 +38,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 20,726 · **Forks**: 506 · **Open issues**: 275 · **Contributors**: 47
+- **Stars**: 20,727 · **Forks**: 507 · **Open issues**: 275 · **Contributors**: 47
 
 ## Totals (cumulative)
 
-- **Releases**: 80 · **Merged PRs**: 67 · **Open PRs**: 4 · **Closed issues**: 267 · **Open issues**: 8 · **Commits**: 900
+- **Releases**: 80 · **Merged PRs**: 67 · **Open PRs**: 6 · **Closed issues**: 267 · **Open issues**: 8 · **Commits**: 900
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 2 | 2 | 0 | 4 | 7 |
-| last60d | 2026-10-01 | 3 | 7 | 4 | 0 | 4 | 12 |
-| 90d | 2026-09-01 | 3 | 9 | 4 | 2 | 4 | 104 |
-| last180d | 2026-06-03 | 3 | 10 | 4 | 7 | 4 | 106 |
-| 360d | 2025-12-05 | 3 | 17 | 4 | 26 | 4 | 151 |
-| last720d | 2024-12-10 | 18 | 28 | 4 | 58 | 8 | 303 |
+| 30d | 2026-11-01 | 1 | 2 | 4 | 0 | 4 | 7 |
+| last60d | 2026-10-02 | 3 | 7 | 6 | 0 | 4 | 12 |
+| 90d | 2026-09-02 | 3 | 9 | 6 | 2 | 4 | 104 |
+| last180d | 2026-06-04 | 3 | 10 | 6 | 7 | 4 | 106 |
+| 360d | 2025-12-06 | 3 | 17 | 6 | 26 | 4 | 151 |
+| last720d | 2024-12-11 | 18 | 28 | 6 | 58 | 8 | 303 |
 
 ## Release assets
 
@@ -85,4 +75,4 @@ Install metadata for fx lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:49:18Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T16:02:33Z._

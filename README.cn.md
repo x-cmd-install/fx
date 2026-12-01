@@ -24,16 +24,6 @@ x install fx
 | Yaml | 45 | 0 | 5 | 1 |
 | Zsh | 33 | 3 | 5 | 1 |
 
-## OpenSSF Scorecard 评分
-
-总评分: **4 / 10**
-
-评分最低的几项:
-
-- **Code-Review** (2/10) — Found 6/29 approved changesets -- score normalized to 2
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-
 ## 源代码
 
 - **上游仓库**: <https://github.com/antonmedv/fx>
@@ -48,22 +38,22 @@ x install fx
 
 ## 流行度
 
-- **Star**: 20,726 · **Fork**: 506 · **开放 issue**: 275 · **贡献者**: 47
+- **Star**: 20,727 · **Fork**: 507 · **开放 issue**: 275 · **贡献者**: 47
 
 ## 累计统计
 
-- **发布数**: 80 · **已合并 PR**: 67 · **开放 PR**: 4 · **已关闭 issue**: 267 · **开放 issue**: 8 · **提交数**: 900
+- **发布数**: 80 · **已合并 PR**: 67 · **开放 PR**: 6 · **已关闭 issue**: 267 · **开放 issue**: 8 · **提交数**: 900
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 2 | 2 | 0 | 4 | 7 |
-| last60d | 2026-10-01 | 3 | 7 | 4 | 0 | 4 | 12 |
-| 90d | 2026-09-01 | 3 | 9 | 4 | 2 | 4 | 104 |
-| last180d | 2026-06-03 | 3 | 10 | 4 | 7 | 4 | 106 |
-| 360d | 2025-12-05 | 3 | 17 | 4 | 26 | 4 | 151 |
-| last720d | 2024-12-10 | 18 | 28 | 4 | 58 | 8 | 303 |
+| 30d | 2026-11-01 | 1 | 2 | 4 | 0 | 4 | 7 |
+| last60d | 2026-10-02 | 3 | 7 | 6 | 0 | 4 | 12 |
+| 90d | 2026-09-02 | 3 | 9 | 6 | 2 | 4 | 104 |
+| last180d | 2026-06-04 | 3 | 10 | 6 | 7 | 4 | 106 |
+| 360d | 2025-12-06 | 3 | 17 | 6 | 26 | 4 | 151 |
+| last720d | 2024-12-11 | 18 | 28 | 6 | 58 | 8 | 303 |
 
 ## Release 资产
 
@@ -85,4 +75,4 @@ fx 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T09:49:18Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T16:02:34Z._
