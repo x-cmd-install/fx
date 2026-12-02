@@ -14,11 +14,11 @@ x install fx
 
 ## Code insight
 
-Total: **25,841** lines of code across **142** files in the top 5 languages.
+Total: **26,530** lines of code across **147** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 24,386 | 1,242 | 2,545 | 131 |
+| Go | 25,075 | 1,379 | 2,640 | 136 |
 | JavaScript | 1,296 | 8 | 167 | 5 |
 | Json | 68 | 0 | 0 | 4 |
 | Yaml | 45 | 0 | 5 | 1 |
@@ -33,27 +33,27 @@ Total: **25,841** lines of code across **142** files in the top 5 languages.
 ## Release
 
 - **Latest**: `40.0.2` (2026-11-20)
-- **Last commit**: 2026-11-20
+- **Last commit**: 2026-12-02
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 20,727 · **Forks**: 507 · **Open issues**: 275 · **Contributors**: 47
+- **Stars**: 20,727 · **Forks**: 506 · **Open issues**: 275 · **Contributors**: 50
 
 ## Totals (cumulative)
 
-- **Releases**: 80 · **Merged PRs**: 67 · **Open PRs**: 6 · **Closed issues**: 267 · **Open issues**: 8 · **Commits**: 900
+- **Releases**: 80 · **Merged PRs**: 71 · **Open PRs**: 2 · **Closed issues**: 269 · **Open issues**: 6 · **Commits**: 905
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 1 | 2 | 4 | 0 | 4 | 7 |
-| last60d | 2026-10-02 | 3 | 7 | 6 | 0 | 4 | 12 |
-| 90d | 2026-09-02 | 3 | 9 | 6 | 2 | 4 | 104 |
-| last180d | 2026-06-04 | 3 | 10 | 6 | 7 | 4 | 106 |
-| 360d | 2025-12-06 | 3 | 17 | 6 | 26 | 4 | 151 |
-| last720d | 2024-12-11 | 18 | 28 | 6 | 58 | 8 | 303 |
+| 30d | 2026-11-02 | 1 | 6 | 0 | 2 | 2 | 12 |
+| last60d | 2026-10-03 | 3 | 11 | 2 | 2 | 2 | 17 |
+| 90d | 2026-09-03 | 3 | 13 | 2 | 4 | 2 | 109 |
+| last180d | 2026-06-05 | 3 | 14 | 2 | 9 | 2 | 111 |
+| 360d | 2025-12-07 | 3 | 21 | 2 | 28 | 2 | 156 |
+| last720d | 2024-12-12 | 18 | 32 | 2 | 60 | 6 | 308 |
 
 ## Release assets
 
@@ -66,6 +66,19 @@ Total: **25,841** lines of code across **142** files in the top 5 languages.
 | [fx_windows_amd64.exe](https://github.com/antonmedv/fx/releases/download/40.0.2/fx_windows_amd64.exe) | 21.7 MiB | `native/win/x64` |
 | [fx_windows_arm64.exe](https://github.com/antonmedv/fx/releases/download/40.0.2/fx_windows_arm64.exe) | 20.2 MiB | `native/win/arm64` |
 
+## Distribution status
+
+Reported by **50** distros on [repology.org](https://repology.org/project/fx). **18** are ✅ on the latest upstream release, **26** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `40.0.2` | ✅ latest |
+| Homebrew | `40.0.2` | ✅ latest |
+| Nix unstable | `40.0.2` | ✅ latest |
+| Void | `39.2.0` | ⚠️ outdated |
+| Alpine edge | `40.0.2` | ✅ latest |
+| openSUSE Tumbleweed | `40.0.2` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for fx lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `fx` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -75,4 +88,4 @@ Install metadata for fx lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T16:02:33Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T21:28:09Z._
