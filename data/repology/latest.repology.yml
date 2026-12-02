@@ -1,62 +1,7 @@
-- repo: nix_stable_25_11
+- repo: nix_stable_24_11
   srcname: fx
   visiblename: fx
-  version: 39.2.0
-  origversion: null
-  status: outdated
-  summary: Terminal JSON viewer
-  maintainers:
-    - phanirithvij2000@gmail.com
-  licenses:
-    - MIT
-- repo: stalix
-  srcname: bin/fx
-  binname: bin/fx
-  visiblename: bin/fx
-  version: 40.0.2
-  origversion: null
-  status: newest
-  maintainers:
-    - anton@samokhvalov.xyz
-  categories:
-    - bin
-- repo: stalix_dev
-  srcname: bin/fx
-  binname: bin/fx
-  visiblename: bin/fx
-  version: 40.0.2
-  origversion: null
-  status: newest
-  maintainers:
-    - anton@samokhvalov.xyz
-  categories:
-    - bin
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: fx
-  binname: fx
-  visiblename: fx
-  version: 40.0.1
-  origversion: 40.0.1-1
-  status: outdated
-  summary: Command-line tool and terminal JSON viewer
-  licenses:
-    - MIT
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: fx
-  binname: fx
-  visiblename: fx
-  version: 40.0.2
-  origversion: 40.0.2-1
-  status: newest
-  summary: Command-line tool and terminal JSON viewer
-  licenses:
-    - MIT
-- repo: nix_stable_24_05
-  srcname: fx
-  visiblename: fx
-  version: 34.0.0
+  version: 35.0.0
   origversion: null
   status: outdated
   summary: Terminal JSON viewer
@@ -64,10 +9,10 @@
     - figsoda@pm.me
   licenses:
     - MIT
-- repo: nix_stable_24_11
+- repo: nix_stable_25_05
   srcname: fx
   visiblename: fx
-  version: 35.0.0
+  version: 36.0.3
   origversion: null
   status: outdated
   summary: Terminal JSON viewer
@@ -231,6 +176,17 @@
     - omni+alpine@hack.org
   licenses:
     - MIT
+- repo: nix_stable_25_11
+  srcname: fx
+  visiblename: fx
+  version: 39.2.0
+  origversion: null
+  status: outdated
+  summary: Terminal JSON viewer
+  maintainers:
+    - phanirithvij2000@gmail.com
+  licenses:
+    - MIT
 - repo: alpine_edge
   subrepo: community
   srcname: fx
@@ -330,25 +286,14 @@
   srcname: sysutils/fx
   binname: fx
   visiblename: sysutils/fx
-  version: 40.0.1
-  origversion: 40.0.1_1
-  status: outdated
+  version: 40.0.2
+  origversion: null
+  status: newest
   summary: Terminal JSON viewer and processor
   maintainers:
     - sunpoet@freebsd.org
   categories:
     - sysutils
-- repo: nix_stable_25_05
-  srcname: fx
-  visiblename: fx
-  version: 36.0.3
-  origversion: null
-  status: outdated
-  summary: Terminal JSON viewer
-  maintainers:
-    - figsoda@pm.me
-  licenses:
-    - MIT
 - repo: gentoo
   srcname: app-misc/fx
   visiblename: app-misc/fx
@@ -431,6 +376,18 @@
     - ISC
   categories:
     - app-misc
+- repo: opensuse_leap_15_5
+  subrepo: main/oss
+  srcname: fx
+  visiblename: fx
+  version: 24.0.0
+  origversion: 24.0.0-bp155.1.26
+  status: outdated
+  summary: Terminal JSON viewer
+  licenses:
+    - MIT
+  categories:
+    - Productivity/Text/Utilities
 - repo: liguros_stable
   srcname: app-misc/fx
   visiblename: app-misc/fx
@@ -525,6 +482,39 @@
   summary: Command-line tool and terminal JSON viewer
   licenses:
     - MIT
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: fx
+  binname: fx
+  visiblename: fx
+  version: 40.0.2
+  origversion: 40.0.2-1
+  status: newest
+  summary: Command-line tool and terminal JSON viewer
+  licenses:
+    - MIT
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: fx
+  binname: fx
+  visiblename: fx
+  version: 40.0.2
+  origversion: 40.0.2-1
+  status: newest
+  summary: Command-line tool and terminal JSON viewer
+  licenses:
+    - MIT
+- repo: nix_stable_24_05
+  srcname: fx
+  visiblename: fx
+  version: 34.0.0
+  origversion: null
+  status: outdated
+  summary: Terminal JSON viewer
+  maintainers:
+    - figsoda@pm.me
+  licenses:
+    - MIT
 - repo: nix_stable_26_05
   srcname: fx
   visiblename: fx
@@ -559,18 +549,6 @@
     - ports@openbsd.org
   categories:
     - textproc
-- repo: opensuse_leap_15_5
-  subrepo: main/oss
-  srcname: fx
-  visiblename: fx
-  version: 24.0.0
-  origversion: 24.0.0-bp155.1.26
-  status: outdated
-  summary: Terminal JSON viewer
-  licenses:
-    - MIT
-  categories:
-    - Productivity/Text/Utilities
 - repo: opensuse_leap_15_6
   subrepo: main/oss
   srcname: fx
@@ -611,17 +589,6 @@
     - dynasticorpheus@gmail.com
   categories:
     - utils
-- repo: parabola
-  subrepo: extra
-  srcname: fx
-  binname: fx
-  visiblename: fx
-  version: 40.0.1
-  origversion: 40.0.1-1
-  status: outdated
-  summary: Command-line tool and terminal JSON viewer
-  licenses:
-    - MIT
 - repo: scoop
   subrepo: main
   binname: fx
@@ -631,6 +598,28 @@
   status: newest
   licenses:
     - MIT
+- repo: stalix
+  srcname: bin/fx
+  binname: bin/fx
+  visiblename: bin/fx
+  version: 40.0.2
+  origversion: null
+  status: newest
+  maintainers:
+    - anton@samokhvalov.xyz
+  categories:
+    - bin
+- repo: stalix_dev
+  srcname: bin/fx
+  binname: bin/fx
+  visiblename: bin/fx
+  version: 40.0.2
+  origversion: null
+  status: newest
+  maintainers:
+    - anton@samokhvalov.xyz
+  categories:
+    - bin
 - repo: termux
   srcname: fx
   binname: fx
