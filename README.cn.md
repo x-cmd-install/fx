@@ -38,7 +38,7 @@ x install fx
 
 ## 流行度
 
-- **Star**: 20,731 · **Fork**: 508 · **开放 issue**: 276 · **贡献者**: 50
+- **Star**: 20,730 · **Fork**: 508 · **开放 issue**: 276 · **贡献者**: 50
 
 ## 累计统计
 
@@ -48,12 +48,12 @@ x install fx
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 1 | 6 | 4 | 3 | 2 | 13 |
-| last60d | 2026-10-06 | 2 | 12 | 5 | 3 | 2 | 18 |
-| 90d | 2026-09-06 | 3 | 14 | 6 | 5 | 2 | 110 |
-| last180d | 2026-06-08 | 3 | 15 | 6 | 10 | 2 | 112 |
-| 360d | 2025-12-10 | 3 | 22 | 6 | 29 | 2 | 157 |
-| last720d | 2024-12-15 | 18 | 33 | 6 | 61 | 6 | 309 |
+| 30d | 2026-11-06 | 1 | 6 | 4 | 3 | 2 | 13 |
+| last60d | 2026-10-07 | 2 | 11 | 5 | 3 | 2 | 18 |
+| 90d | 2026-09-07 | 3 | 14 | 6 | 5 | 2 | 110 |
+| last180d | 2026-06-09 | 3 | 15 | 6 | 10 | 2 | 112 |
+| 360d | 2025-12-11 | 3 | 22 | 6 | 29 | 2 | 157 |
+| last720d | 2024-12-16 | 18 | 33 | 6 | 61 | 6 | 309 |
 
 ## Release 资产
 
@@ -66,6 +66,20 @@ x install fx
 | [fx_windows_amd64.exe](https://github.com/antonmedv/fx/releases/download/40.0.2/fx_windows_amd64.exe) | 21.7 MiB | `native/win/x64` |
 | [fx_windows_arm64.exe](https://github.com/antonmedv/fx/releases/download/40.0.2/fx_windows_arm64.exe) | 20.2 MiB | `native/win/arm64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/fx) 上共有 **57** 个发行版报告此项目。**25** 个 ✅ 已是最新上游版本，**26** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Arch | `40.0.2` | ✅ latest |
+| Homebrew | `40.0.2` | ✅ latest |
+| Fedora rawhide | `40.0.2` | ✅ latest |
+| Nix unstable | `40.0.2` | ✅ latest |
+| Void | `39.2.0` | ⚠️ outdated |
+| Alpine edge | `40.0.2` | ✅ latest |
+| openSUSE Tumbleweed | `40.0.2` | ✅ latest |
+
 ## 改进这些数据
 
 fx 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `fx` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -75,4 +89,4 @@ fx 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261205.yml` · 2026-12-05T07:41:46Z._
+_数据快照: `data/card/261206.yml` · 2026-12-06T07:19:25Z._
