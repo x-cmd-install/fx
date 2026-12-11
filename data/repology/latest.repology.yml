@@ -1,3 +1,48 @@
+- repo: stalix
+  srcname: bin/fx
+  binname: bin/fx
+  visiblename: bin/fx
+  version: 40.0.2
+  origversion: null
+  status: newest
+  maintainers:
+    - anton@samokhvalov.xyz
+  categories:
+    - bin
+- repo: stalix_dev
+  srcname: bin/fx
+  binname: bin/fx
+  visiblename: bin/fx
+  version: 40.0.2
+  origversion: null
+  status: newest
+  maintainers:
+    - anton@samokhvalov.xyz
+  categories:
+    - bin
+- repo: termux
+  srcname: fx
+  binname: fx
+  visiblename: fx
+  version: 40.0.2
+  origversion: null
+  status: newest
+  summary: Interactive JSON viewer on your terminal
+  maintainers:
+    - flosnvjx@github
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: fx
+  binname: fx
+  visiblename: fx
+  version: 39.2.0
+  origversion: 39.2.0_2
+  status: outdated
+  summary: Terminal JSON viewer & processor
+  maintainers:
+    - pangolin@vivaldi.net
+  licenses:
+    - MIT
 - repo: alpine_3_20
   subrepo: community
   srcname: fx
@@ -335,7 +380,7 @@
   binname: fx
   visiblename: sysutils/fx
   version: 40.0.2
-  origversion: null
+  origversion: 40.0.2_1
   status: newest
   summary: Terminal JSON viewer and processor
   maintainers:
@@ -407,6 +452,15 @@
   origversion: null
   status: rolling
   summary: Terminal JSON viewer
+- repo: scoop
+  subrepo: main
+  binname: fx
+  visiblename: fx
+  version: 40.0.2
+  origversion: null
+  status: newest
+  licenses:
+    - MIT
 - repo: liguros_stable
   srcname: app-misc/fx
   visiblename: app-misc/fx
@@ -681,57 +735,3 @@
     - dynasticorpheus@gmail.com
   categories:
     - utils
-- repo: scoop
-  subrepo: main
-  binname: fx
-  visiblename: fx
-  version: 40.0.2
-  origversion: null
-  status: newest
-  licenses:
-    - MIT
-- repo: stalix
-  srcname: bin/fx
-  binname: bin/fx
-  visiblename: bin/fx
-  version: 40.0.2
-  origversion: null
-  status: newest
-  maintainers:
-    - anton@samokhvalov.xyz
-  categories:
-    - bin
-- repo: stalix_dev
-  srcname: bin/fx
-  binname: bin/fx
-  visiblename: bin/fx
-  version: 40.0.2
-  origversion: null
-  status: newest
-  maintainers:
-    - anton@samokhvalov.xyz
-  categories:
-    - bin
-- repo: termux
-  srcname: fx
-  binname: fx
-  visiblename: fx
-  version: 40.0.2
-  origversion: null
-  status: newest
-  summary: Interactive JSON viewer on your terminal
-  maintainers:
-    - flosnvjx@github
-- repo: void_x86_64
-  subrepo: x86_64
-  srcname: fx
-  binname: fx
-  visiblename: fx
-  version: 39.2.0
-  origversion: 39.2.0_2
-  status: outdated
-  summary: Terminal JSON viewer & processor
-  maintainers:
-    - pangolin@vivaldi.net
-  licenses:
-    - MIT
