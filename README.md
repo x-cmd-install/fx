@@ -24,6 +24,16 @@ Total: **27,838** lines of code across **152** files in the top 5 languages.
 | Yaml | 45 | 0 | 5 | 1 |
 | Zsh | 33 | 3 | 5 | 1 |
 
+## OpenSSF Scorecard
+
+Overall score: **4 / 10**
+
+Lowest-scoring checks:
+
+- **Code-Review** (2/10) — Found 6/29 approved changesets -- score normalized to 2
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+
 ## Source
 
 - **Upstream**: <https://github.com/antonmedv/fx>
@@ -38,7 +48,7 @@ Total: **27,838** lines of code across **152** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 20,740 · **Forks**: 508 · **Open issues**: 279 · **Contributors**: 50
+- **Stars**: 20,741 · **Forks**: 508 · **Open issues**: 279 · **Contributors**: 50
 
 ## Totals (cumulative)
 
@@ -48,12 +58,12 @@ Total: **27,838** lines of code across **152** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 1 | 10 | 3 | 4 | 4 | 17 |
-| last60d | 2026-10-12 | 2 | 15 | 4 | 4 | 4 | 19 |
-| 90d | 2026-09-12 | 3 | 18 | 5 | 5 | 4 | 114 |
-| last180d | 2026-06-14 | 3 | 19 | 5 | 11 | 4 | 116 |
-| 360d | 2025-12-16 | 3 | 26 | 5 | 30 | 4 | 161 |
-| last720d | 2024-12-21 | 18 | 37 | 5 | 62 | 8 | 313 |
+| 30d | 2026-11-12 | 1 | 9 | 3 | 4 | 4 | 17 |
+| last60d | 2026-10-13 | 2 | 15 | 4 | 4 | 4 | 19 |
+| 90d | 2026-09-13 | 3 | 18 | 5 | 5 | 4 | 114 |
+| last180d | 2026-06-15 | 3 | 19 | 5 | 10 | 4 | 116 |
+| 360d | 2025-12-17 | 3 | 26 | 5 | 30 | 4 | 161 |
+| last720d | 2024-12-22 | 18 | 37 | 5 | 62 | 8 | 313 |
 
 ## Release assets
 
@@ -66,20 +76,6 @@ Total: **27,838** lines of code across **152** files in the top 5 languages.
 | [fx_windows_amd64.exe](https://github.com/antonmedv/fx/releases/download/40.0.2/fx_windows_amd64.exe) | 21.7 MiB | `native/win/x64` |
 | [fx_windows_arm64.exe](https://github.com/antonmedv/fx/releases/download/40.0.2/fx_windows_arm64.exe) | 20.2 MiB | `native/win/arm64` |
 
-## Distribution status
-
-Reported by **57** distros on [repology.org](https://repology.org/project/fx). **25** are ✅ on the latest upstream release, **26** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `40.0.2` | ✅ latest |
-| Homebrew | `40.0.2` | ✅ latest |
-| Fedora rawhide | `40.0.2` | ✅ latest |
-| Nix unstable | `40.0.2` | ✅ latest |
-| Void | `39.2.0` | ⚠️ outdated |
-| Alpine edge | `40.0.2` | ✅ latest |
-| openSUSE Tumbleweed | `40.0.2` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for fx lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `fx` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -89,4 +85,4 @@ Install metadata for fx lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:01:13Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T14:46:46Z._

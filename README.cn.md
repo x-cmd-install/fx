@@ -24,6 +24,16 @@ x install fx
 | Yaml | 45 | 0 | 5 | 1 |
 | Zsh | 33 | 3 | 5 | 1 |
 
+## OpenSSF Scorecard 评分
+
+总评分: **4 / 10**
+
+评分最低的几项:
+
+- **Code-Review** (2/10) — Found 6/29 approved changesets -- score normalized to 2
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+
 ## 源代码
 
 - **上游仓库**: <https://github.com/antonmedv/fx>
@@ -38,7 +48,7 @@ x install fx
 
 ## 流行度
 
-- **Star**: 20,740 · **Fork**: 508 · **开放 issue**: 279 · **贡献者**: 50
+- **Star**: 20,741 · **Fork**: 508 · **开放 issue**: 279 · **贡献者**: 50
 
 ## 累计统计
 
@@ -48,12 +58,12 @@ x install fx
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 1 | 10 | 3 | 4 | 4 | 17 |
-| last60d | 2026-10-12 | 2 | 15 | 4 | 4 | 4 | 19 |
-| 90d | 2026-09-12 | 3 | 18 | 5 | 5 | 4 | 114 |
-| last180d | 2026-06-14 | 3 | 19 | 5 | 11 | 4 | 116 |
-| 360d | 2025-12-16 | 3 | 26 | 5 | 30 | 4 | 161 |
-| last720d | 2024-12-21 | 18 | 37 | 5 | 62 | 8 | 313 |
+| 30d | 2026-11-12 | 1 | 9 | 3 | 4 | 4 | 17 |
+| last60d | 2026-10-13 | 2 | 15 | 4 | 4 | 4 | 19 |
+| 90d | 2026-09-13 | 3 | 18 | 5 | 5 | 4 | 114 |
+| last180d | 2026-06-15 | 3 | 19 | 5 | 10 | 4 | 116 |
+| 360d | 2025-12-17 | 3 | 26 | 5 | 30 | 4 | 161 |
+| last720d | 2024-12-22 | 18 | 37 | 5 | 62 | 8 | 313 |
 
 ## Release 资产
 
@@ -66,20 +76,6 @@ x install fx
 | [fx_windows_amd64.exe](https://github.com/antonmedv/fx/releases/download/40.0.2/fx_windows_amd64.exe) | 21.7 MiB | `native/win/x64` |
 | [fx_windows_arm64.exe](https://github.com/antonmedv/fx/releases/download/40.0.2/fx_windows_arm64.exe) | 20.2 MiB | `native/win/arm64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/fx) 上共有 **57** 个发行版报告此项目。**25** 个 ✅ 已是最新上游版本，**26** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Arch | `40.0.2` | ✅ latest |
-| Homebrew | `40.0.2` | ✅ latest |
-| Fedora rawhide | `40.0.2` | ✅ latest |
-| Nix unstable | `40.0.2` | ✅ latest |
-| Void | `39.2.0` | ⚠️ outdated |
-| Alpine edge | `40.0.2` | ✅ latest |
-| openSUSE Tumbleweed | `40.0.2` | ✅ latest |
-
 ## 改进这些数据
 
 fx 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `fx` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -89,4 +85,4 @@ fx 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261211.yml` · 2026-12-11T15:01:13Z._
+_数据快照: `data/card/261212.yml` · 2026-12-12T14:46:47Z._
