@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 20,747 · **Forks**: 510 · **Open issues**: 279 · **Contributors**: 50
+- **Stars**: 20,748 · **Forks**: 512 · **Open issues**: 279 · **Contributors**: 50
 
 ## Totals (cumulative)
 
-- **Releases**: 80 · **Merged PRs**: 76 · **Open PRs**: 7 · **Closed issues**: 271 · **Open issues**: 8 · **Commits**: 910
+- **Releases**: 80 · **Merged PRs**: 76 · **Open PRs**: 10 · **Closed issues**: 271 · **Open issues**: 8 · **Commits**: 910
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 1 | 9 | 5 | 4 | 4 | 17 |
-| last60d | 2026-10-16 | 2 | 14 | 6 | 4 | 4 | 19 |
-| 90d | 2026-09-16 | 3 | 18 | 7 | 4 | 4 | 114 |
-| last180d | 2026-06-18 | 3 | 19 | 7 | 10 | 4 | 116 |
-| 360d | 2025-12-20 | 3 | 26 | 7 | 30 | 4 | 161 |
-| last720d | 2024-12-25 | 18 | 37 | 7 | 62 | 8 | 313 |
+| 30d | 2026-11-16 | 1 | 9 | 8 | 4 | 4 | 17 |
+| last60d | 2026-10-17 | 2 | 14 | 9 | 4 | 4 | 19 |
+| 90d | 2026-09-17 | 3 | 18 | 10 | 4 | 4 | 114 |
+| last180d | 2026-06-19 | 3 | 19 | 10 | 10 | 4 | 116 |
+| 360d | 2025-12-21 | 3 | 26 | 10 | 30 | 4 | 161 |
+| last720d | 2024-12-26 | 18 | 37 | 10 | 62 | 8 | 313 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for fx lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:54:30Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T13:14:50Z._
