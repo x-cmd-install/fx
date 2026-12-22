@@ -1,74 +1,25 @@
-- repo: stalix_dev
-  srcname: bin/fx
-  binname: bin/fx
-  visiblename: bin/fx
-  version: 40.0.2
-  origversion: null
-  status: newest
-  maintainers:
-    - anton@samokhvalov.xyz
-  categories:
-    - bin
-- repo: scoop
-  subrepo: main
-  binname: fx
-  visiblename: fx
-  version: 40.0.2
-  origversion: null
-  status: newest
-  licenses:
-    - MIT
-- repo: stalix
-  srcname: bin/fx
-  binname: bin/fx
-  visiblename: bin/fx
-  version: 40.0.2
-  origversion: null
-  status: newest
-  maintainers:
-    - anton@samokhvalov.xyz
-  categories:
-    - bin
-- repo: opensuse_leap_15_5
-  subrepo: main/oss
+- repo: nix_stable_25_05
   srcname: fx
   visiblename: fx
-  version: 24.0.0
-  origversion: 24.0.0-bp155.1.26
+  version: 36.0.3
+  origversion: null
   status: outdated
   summary: Terminal JSON viewer
+  maintainers:
+    - figsoda@pm.me
   licenses:
     - MIT
-  categories:
-    - Productivity/Text/Utilities
-- repo: opensuse_leap_15_6
-  subrepo: main/oss
+- repo: nix_stable_25_11
   srcname: fx
   visiblename: fx
-  version: 24.1.0
-  origversion: 24.1.0-bp156.1.13
+  version: 39.2.0
+  origversion: null
   status: outdated
   summary: Terminal JSON viewer
+  maintainers:
+    - phanirithvij2000@gmail.com
   licenses:
     - MIT
-  categories:
-    - Productivity/Text/Utilities
-- repo: opensuse_tumbleweed
-  subrepo: src-oss
-  srcname: fx
-  binnames:
-    - fx
-    - fx-debuginfo
-    - fx-debugsource
-  visiblename: fx
-  version: 40.0.2
-  origversion: 40.0.2-1.1
-  status: newest
-  summary: Terminal JSON viewer
-  licenses:
-    - MIT
-  categories:
-    - Productivity/Text/Utilities
 - repo: alpine_3_20
   subrepo: community
   srcname: fx
@@ -544,18 +495,6 @@
     - ISC
   categories:
     - app-misc
-- repo: openwrt_24_10_x86_64
-  subrepo: packages
-  srcname: feeds/packages/utils/fx
-  binname: fx
-  visiblename: fx
-  version: 39.0.1
-  origversion: 39.0.1-r1
-  status: outdated
-  maintainers:
-    - dynasticorpheus@gmail.com
-  categories:
-    - utils
 - repo: liguros_develop
   srcname: app-misc/fx
   visiblename: app-misc/fx
@@ -627,9 +566,9 @@
   srcname: fx
   binname: fx
   visiblename: fx
-  version: 40.0.1
-  origversion: 40.0.1-1
-  status: outdated
+  version: 40.0.2
+  origversion: 40.0.2-1
+  status: newest
   summary: Command-line tool and terminal JSON viewer
   licenses:
     - MIT
@@ -677,28 +616,6 @@
     - figsoda@pm.me
   licenses:
     - MIT
-- repo: nix_stable_25_05
-  srcname: fx
-  visiblename: fx
-  version: 36.0.3
-  origversion: null
-  status: outdated
-  summary: Terminal JSON viewer
-  maintainers:
-    - figsoda@pm.me
-  licenses:
-    - MIT
-- repo: nix_stable_25_11
-  srcname: fx
-  visiblename: fx
-  version: 39.2.0
-  origversion: null
-  status: outdated
-  summary: Terminal JSON viewer
-  maintainers:
-    - phanirithvij2000@gmail.com
-  licenses:
-    - MIT
 - repo: nix_stable_26_05
   srcname: fx
   visiblename: fx
@@ -744,6 +661,89 @@
     - ports@openbsd.org
   categories:
     - textproc
+- repo: opensuse_leap_15_5
+  subrepo: main/oss
+  srcname: fx
+  visiblename: fx
+  version: 24.0.0
+  origversion: 24.0.0-bp155.1.26
+  status: outdated
+  summary: Terminal JSON viewer
+  licenses:
+    - MIT
+  categories:
+    - Productivity/Text/Utilities
+- repo: opensuse_leap_15_6
+  subrepo: main/oss
+  srcname: fx
+  visiblename: fx
+  version: 24.1.0
+  origversion: 24.1.0-bp156.1.13
+  status: outdated
+  summary: Terminal JSON viewer
+  licenses:
+    - MIT
+  categories:
+    - Productivity/Text/Utilities
+- repo: opensuse_tumbleweed
+  subrepo: src-oss
+  srcname: fx
+  binnames:
+    - fx
+    - fx-debuginfo
+    - fx-debugsource
+  visiblename: fx
+  version: 40.0.2
+  origversion: 40.0.2-1.1
+  status: newest
+  summary: Terminal JSON viewer
+  licenses:
+    - MIT
+  categories:
+    - Productivity/Text/Utilities
+- repo: openwrt_24_10_x86_64
+  subrepo: packages
+  srcname: feeds/packages/utils/fx
+  binname: fx
+  visiblename: fx
+  version: 39.0.1
+  origversion: 39.0.1-r1
+  status: outdated
+  maintainers:
+    - dynasticorpheus@gmail.com
+  categories:
+    - utils
+- repo: scoop
+  subrepo: main
+  binname: fx
+  visiblename: fx
+  version: 40.0.2
+  origversion: null
+  status: newest
+  licenses:
+    - MIT
+- repo: stalix
+  srcname: bin/fx
+  binname: bin/fx
+  visiblename: bin/fx
+  version: 40.0.2
+  origversion: null
+  status: newest
+  maintainers:
+    - anton@samokhvalov.xyz
+  categories:
+    - bin
+- repo: stalix_dev
+  srcname: bin/fx
+  binname: bin/fx
+  visiblename: bin/fx
+  version: 40.0.2
+  origversion: null
+  status: newest
+  maintainers:
+    - anton@samokhvalov.xyz
+  categories:
+    - bin
 - repo: termux
   srcname: fx
   binname: fx
