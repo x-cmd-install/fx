@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 20,754 · **Forks**: 516 · **Open issues**: 279 · **Contributors**: 50
+- **Stars**: 20,755 · **Forks**: 515 · **Open issues**: 279 · **Contributors**: 50
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 9 | 12 | 2 | 3 | 10 |
-| last60d | 2026-10-24 | 1 | 14 | 13 | 4 | 4 | 17 |
-| 90d | 2026-09-24 | 3 | 17 | 14 | 4 | 4 | 72 |
-| last180d | 2026-06-26 | 3 | 19 | 14 | 10 | 4 | 116 |
-| 360d | 2025-12-28 | 3 | 26 | 14 | 27 | 4 | 161 |
-| last720d | 2025-01-02 | 18 | 37 | 14 | 62 | 8 | 313 |
+| 30d | 2026-11-24 | 0 | 9 | 12 | 2 | 3 | 10 |
+| last60d | 2026-10-25 | 1 | 14 | 13 | 4 | 4 | 17 |
+| 90d | 2026-09-25 | 3 | 17 | 14 | 4 | 4 | 72 |
+| last180d | 2026-06-27 | 3 | 19 | 14 | 10 | 4 | 116 |
+| 360d | 2025-12-29 | 3 | 26 | 14 | 26 | 4 | 161 |
+| last720d | 2025-01-03 | 18 | 37 | 14 | 62 | 8 | 313 |
 
 ## Release assets
 
@@ -76,6 +76,20 @@ Lowest-scoring checks:
 | [fx_windows_amd64.exe](https://github.com/antonmedv/fx/releases/download/40.0.2/fx_windows_amd64.exe) | 21.7 MiB | `native/win/x64` |
 | [fx_windows_arm64.exe](https://github.com/antonmedv/fx/releases/download/40.0.2/fx_windows_arm64.exe) | 20.2 MiB | `native/win/arm64` |
 
+## Distribution status
+
+Reported by **59** distros on [repology.org](https://repology.org/project/fx). **28** are ✅ on the latest upstream release, **25** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `40.0.2` | ✅ latest |
+| Homebrew | `HEAD` | 🔄 rolling |
+| Fedora rawhide | `40.0.2` | ✅ latest |
+| Nix unstable | `40.0.2` | ✅ latest |
+| Void | `39.2.0` | ⚠️ outdated |
+| Alpine edge | `40.0.2` | ✅ latest |
+| openSUSE Tumbleweed | `40.0.2` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for fx lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `fx` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -85,4 +99,4 @@ Install metadata for fx lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T05:52:52Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T05:57:35Z._
