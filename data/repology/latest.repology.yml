@@ -1,3 +1,25 @@
+- repo: nix_stable_24_05
+  srcname: fx
+  visiblename: fx
+  version: 34.0.0
+  origversion: null
+  status: outdated
+  summary: Terminal JSON viewer
+  maintainers:
+    - figsoda@pm.me
+  licenses:
+    - MIT
+- repo: nix_stable_24_11
+  srcname: fx
+  visiblename: fx
+  version: 35.0.0
+  origversion: null
+  status: outdated
+  summary: Terminal JSON viewer
+  maintainers:
+    - figsoda@pm.me
+  licenses:
+    - MIT
 - repo: nix_stable_25_05
   srcname: fx
   visiblename: fx
@@ -280,6 +302,13 @@
     - omni+alpine@hack.org
   licenses:
     - MIT
+- repo: homebrew
+  srcname: fx
+  visiblename: fx
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Terminal JSON viewer
 - repo: alt_p11
   srcname: fx
   binnames:
@@ -454,13 +483,6 @@
   origversion: null
   status: newest
   summary: Terminal JSON viewer
-- repo: homebrew
-  srcname: fx
-  visiblename: fx
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Terminal JSON viewer
 - repo: liguros_stable
   srcname: app-misc/fx
   visiblename: app-misc/fx
@@ -592,28 +614,6 @@
   origversion: 40.0.2-1
   status: newest
   summary: Command-line tool and terminal JSON viewer
-  licenses:
-    - MIT
-- repo: nix_stable_24_05
-  srcname: fx
-  visiblename: fx
-  version: 34.0.0
-  origversion: null
-  status: outdated
-  summary: Terminal JSON viewer
-  maintainers:
-    - figsoda@pm.me
-  licenses:
-    - MIT
-- repo: nix_stable_24_11
-  srcname: fx
-  visiblename: fx
-  version: 35.0.0
-  origversion: null
-  status: outdated
-  summary: Terminal JSON viewer
-  maintainers:
-    - figsoda@pm.me
   licenses:
     - MIT
 - repo: nix_stable_26_05
